@@ -1,5 +1,5 @@
 {
-  "xau": 3768.100098,
+  "xau": 3756.27002,
   "htf_regime": "AVG VOL 1.0 | IGN 1 CONF 1",
   "htf_sweep": "NO SWEEP - STAY OUT",
   "breath": "NONE",
@@ -13,7 +13,7 @@
   "bal": 10000,
   "pos": [],
   "server": "BEAST V5.3 INVASION + V8.3 FREE",
-  "last_check": "2026-12-07 04:36:26.094002",
+  "last_check": "2026-12-07 16:13:55.116428",
   "ny": true,
   "fifty": 0
 }
